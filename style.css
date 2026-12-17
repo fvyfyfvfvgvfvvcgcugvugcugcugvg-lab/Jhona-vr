@@ -1,0 +1,28 @@
+:root{color-scheme:dark;--bg:#080d1b;--cyan:#54e7ff;--muted:#a9b8d0}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% 0,#162b4b,var(--bg) 60%);color:#f4f8ff;font-family:system-ui,Arial,sans-serif;min-height:100vh}
+header{padding:22px 18px 12px;text-align:center}
+h1{margin:0;font-size:clamp(30px,8vw,48px);letter-spacing:3px}
+h1 span{color:var(--cyan)}
+header p{margin:5px 0;color:var(--muted);font-size:14px}
+main{width:min(920px,100%);margin:auto;padding:10px 16px 40px}
+.card{background:#101a2dcc;border:1px solid #29405f;border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 12px 35px #0005}
+h2{font-size:18px;margin:0 0 12px}
+.buttons{display:flex;flex-wrap:wrap;gap:9px}
+.btn{border:0;border-radius:12px;padding:13px 16px;font-weight:700;background:var(--cyan);color:#06121c;font-size:14px;cursor:pointer}
+.btn.secondary{background:#253651;color:#f4f8ff;border:1px solid #3a5478}
+.btn:disabled{opacity:.5}
+#status{color:var(--muted);font-size:13px;line-height:1.5;margin-top:12px}
+#vr{display:flex;width:100%;height:min(54vh,390px);min-height:230px;overflow:hidden;border-radius:15px;background:#050a15;border:1px solid #35516f}
+.eye{position:relative;flex:1;overflow:hidden;border-right:1px solid #6e8ba8;background:radial-gradient(ellipse at 50% 65%,#244b68,#0b1427 68%)}
+.eye:last-child{border:0}
+.scene{position:absolute;inset:0;display:grid;place-items:center;perspective:500px}
+.horizon{position:absolute;left:-20%;right:-20%;bottom:-40%;height:85%;border:2px solid #398ca4;border-radius:50%;transform:rotateX(68deg);background:repeating-linear-gradient(0deg,transparent 0 28px,#1c5269 29px 30px),repeating-linear-gradient(90deg,transparent 0 28px,#1c5269 29px 30px)}
+.cube{width:68px;height:68px;background:linear-gradient(135deg,#58edff,#2364b7);box-shadow:0 0 35px #54e7ff88;border:2px solid #b7f7ff;transform:rotateX(-18deg) rotateY(30deg);z-index:2}
+.cross{position:absolute;z-index:4;left:50%;top:50%;width:22px;height:22px;transform:translate(-50%,-50%);border:1px solid #ffffffaa;border-radius:50%}
+#cameraArea{display:none;margin-top:12px}
+#cam{width:100%;max-height:240px;object-fit:cover;border-radius:12px;transform:scaleX(-1);background:#050a15}
+#handCanvas{display:none}
+.small{font-size:12px;color:var(--muted);line-height:1.5}
+.pill{display:inline-block;border:1px solid #35516f;border-radius:999px;padding:5px 9px;font-size:11px;color:#b9eefa;margin:0 5px 6px 0}
+footer{text-align:center;color:#71839d;font-size:12px;padding:8px}

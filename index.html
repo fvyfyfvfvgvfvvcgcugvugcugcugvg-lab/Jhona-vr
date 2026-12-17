@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080d1b">
+  <title>JHONA VR</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>JHONA <span>VR</span></h1>
+    <p>Seu primeiro laboratório de realidade virtual</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>🥽 Visor VR</h2>
+      <div id="vr" aria-label="Visualização de realidade virtual">
+        <div class="eye"><div class="scene"><div class="horizon"></div><div class="cube"></div><div class="cross"></div></div></div>
+        <div class="eye"><div class="scene"><div class="horizon"></div><div class="cube"></div><div class="cross"></div></div></div>
+      </div>
+      <p class="small">Coloque o celular no suporte VR na horizontal. Esta é uma demonstração estereoscópica simples.</p>
+      <div class="buttons">
+        <button class="btn" id="vrBtn">Ativar modo VR</button>
+        <button class="btn secondary" id="motionBtn">Ativar movimento da cabeça</button>
+      </div>
+      <div id="status" role="status">Pronto. Permita os sensores e a câmera somente quando quiser usar esses recursos.</div>
+    </section>
+
+    <section class="card">
+      <h2>✋ Rastreamento das mãos</h2>
+      <p class="small">A câmera traseira tenta reconhecer sua mão e acompanhar os dedos. Use boa iluminação e mantenha a mão visível. O processamento acontece no navegador.</p>
+      <div class="buttons">
+        <button class="btn" id="camBtn">Ligar câmera traseira</button>
+        <button class="btn secondary" id="stopBtn" disabled>Desligar câmera</button>
+      </div>
+      <div id="cameraArea">
+        <video id="cam" playsinline autoplay muted></video>
+        <canvas id="handCanvas"></canvas>
+        <p class="small" id="handStatus">Aguardando a câmera…</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Como usar</h2>
+      <div>
+        <span class="pill">1 · Abra no Chrome</span>
+        <span class="pill">2 · Permita os sensores</span>
+        <span class="pill">3 · Ligue a câmera</span>
+        <span class="pill">4 · Coloque no VR Box</span>
+      </div>
+      <p class="small">A disponibilidade do giroscópio varia conforme o modelo do celular. Se o aparelho não tiver o sensor necessário, o movimento da cabeça pode não funcionar. O reconhecimento de mãos pode ficar lento em alguns aparelhos.</p>
+    </section>
+  </main>
+  <footer>JHONA VR · Experimento para navegador Android</footer>
+</body>
+</html>
